@@ -1,6 +1,6 @@
 Changelog
 
-- 22/03/2026 : Reprise du projet
+- 22/03/2026 : Project restart
 - 26/03/2026 : ReadMe
 - 28/03/2026 : Code Version 1.0 published
 - 30/03/2026 : Code Version 1.1 published
