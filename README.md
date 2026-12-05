@@ -1,3 +1,3 @@
-Project 1 : 🔥 Methane Combustion Simulation — From Scratch
+Project 1 : 🔥 Methane Combustion Simulation — A multiphysics and multiapproach simulation
 
 ---> PLEASE CONSULT README.PDF
