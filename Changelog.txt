@@ -1,7 +1,7 @@
 Changelog
 
 22/03/2026 : Project restart
-26/03/2026 : ReadMe
+26/03/2026 : Read-Me
 28/03/2026 : Code Version 1.0 published
 30/03/2026 : Code Version 1.1 published
     - Add figures and parameters saving
