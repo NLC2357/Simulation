@@ -5,7 +5,7 @@ Changelog
 28/03/2026 : Code Version 1.0 published
 30/03/2026 : Code Version 1.1 published
     - Add figures and parameters saving
-04/04/2026 : First results
+04/04/2026 : First Python results published
 30/11/2026 : 0D calculation published
 05/12/2026 : 
     - Read-Me update
