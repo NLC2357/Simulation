@@ -8,4 +8,5 @@ Changelog
 04/04/2026 : First results
 30/11/2026 : 0D calculation published
 05/12/2026 : 
-    - Mise à jour du Read-Me
+    - Read-Me update
+    - 0D file update
