@@ -1,12 +1,14 @@
 Changelog
 
 22/03/2026 : Project restart
-26/03/2026 : Read-Me
+26/03/2026 : Read-Me published
 28/03/2026 : Code Version 1.0 published
 30/03/2026 : Code Version 1.1 published
     - Add figures and parameters saving
 04/04/2026 : First Python results published
 30/11/2026 : 0D calculation published
-05/12/2026 : 
+05-06/12/2026 : 
     - Read-Me update
     - 0D file update
+    - COMSOL results validated
+    - Validated COMSOL parameters file published
